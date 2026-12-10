@@ -90,6 +90,9 @@ permalink: /publications/
 1\.	**Gwyther, D. E.** and S. Cook, B. K. Galton-Fenzi, A. Fraser, F. S. Graham, K. Kusahara, A. Treverrow, L. M. Jong, J. L. Roberts, S. R. Rintoul, A. Worby, & T. van Ommen, Position analysis: the Antarctic ice sheet and sea level, Antarctic Climate and Ecosystems Cooperative Research Centre pp. 1-36. ISSN 1835-7911 (2017)
 
 ### Media \& outreach
+
+28\. Article, [The Ocean's Hidden Weather: European Geophysical Union Blog](https://blogs.egu.eu/divisions/os/2026/12/07/the-oceans-hidden-weather/), EGU (2026)
+
 27\. Scientist presenter, _Researchers on Tap event_, World Science Festival Brisbane (2026)
 
 26\. Science presenter, Antarctic science and living in Antarctica, Prep, Oakleigh State School (2026)
